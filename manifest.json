@@ -1,0 +1,10 @@
+{
+  "name": "Gayan Ganga Coaching Centre",
+  "short_name": "Gayan Ganga",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d47a1",
+  "icons": []
+}
